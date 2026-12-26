@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TUZVPN Docs - VLESS Reality Guides, Happ Setup &amp; Local Link Diagnostics</title>
+  <meta name="description" content="Open documentation and browser-side utilities for VLESS Reality, Happ, INCY, v2RayTun, v2rayNG, and Hiddify." />
+  <link rel="canonical" href="https://tuzvpn.github.io/" />
+  <style>
+    :root { color-scheme: dark; --bg:#070b08; --card:#0d1410; --fg:#e8f4ec; --muted:#9ab0a2; --accent:#49e27e; --border:#1c2d22; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); line-height:1.6; }
+    main { max-width:860px; margin:0 auto; padding:48px 20px 72px; }
+    h1, h2 { line-height:1.25; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); margin:24px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:18px; }
+    .muted { color:var(--muted); font-size:0.95rem; }
+    code { background:#132018; padding:2px 6px; border-radius:4px; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); font-size:0.9rem; color:var(--muted); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "TUZVPN Open Guides",
+    "url": "https://tuzvpn.github.io/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "TUZVPN",
+      "url": "https://www.tuzvpn.com/",
+      "sameAs": [
+        "https://www.tuzvpn.com/",
+        "https://www.tuzvpn.com/en",
+        "https://github.com/tuzvpn",
+        "https://dev.to/tuzvpn",
+        "https://www.saashub.com/tuzvpn-alternatives"
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <p class="muted">// open documentation &amp; local diagnostics</p>
+    <h1>TUZVPN VLESS Reality &amp; Client Documentation</h1>
+    <p>Technical checklists, transport reference (TCP XTLS-Vision, XHTTP, gRPC), and client-side browser diagnostics maintained by <a href="https://www.tuzvpn.com/en">TUZVPN</a>.</p>
+
+    <h2>Free Browser-Side Tools (No Key Upload)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3><a href="https://www.tuzvpn.com/tools/vless">VLESS / VMess / Trojan Inspector</a></h3>
+        <p class="muted">Parse <code>vless://</code>, <code>vmess://</code>, <code>trojan://</code>, and <code>ss://</code> URIs locally in your browser: inspect SNI, Reality public key, short ID, uTLS fingerprint, and generate QR codes offline.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://www.tuzvpn.com/en/ip">IP, ASN &amp; WebRTC Leak Checker</a></h3>
+        <p class="muted">Verify external IPv4/IPv6, ISP/ASN routing, browser timezone alignment, and WebRTC candidate leaks right after enabling your VPN tunnel.</p>
+      </div>
+    </div>
+
+    <h2>Client Setup &amp; Protocol Guides (RU / EN)</h2>
+    <ul>
+      <li><a href="https://www.tuzvpn.com/vpn/vless-podpiska">VLESS Reality Subscription Overview</a> - 12 locations, 5 to 10 devices, dedicated LTE nodes for mobile allowlists.</li>
+      <li><a href="https://www.tuzvpn.com/vpn/happ">Happ Client Setup Guide</a> - automatic split-tunneling for domestic banking apps and one-tap subscription import.</li>
+      <li><a href="https://www.tuzvpn.com/vpn/klyuchi-vpn">VLESS Keys &amp; Subscriptions Guide</a> - how subscription links auto-update servers without manual re-imports.</li>
+      <li><a href="https://www.tuzvpn.com/blog/dns-leak">DNS &amp; WebRTC Leak Troubleshooting</a> - step-by-step fix for Windows, macOS, Android, and iOS.</li>
+      <li><a href="https://www.tuzvpn.com/en">TUZVPN Official Website (EN)</a> / <a href="https://www.tuzvpn.com/">TUZVPN (RU)</a></li>
+    </ul>
+
+    <h2>Open-Source Repositories &amp; Community</h2>
+    <ul>
+      <li><a href="https://github.com/tuzvpn/vless-happ-guides" rel="me">GitHub: tuzvpn/vless-happ-guides</a> (includes Node.js CLI <code>inspect-vless.mjs</code>)</li>
+      <li><a href="https://dev.to/tuzvpn" rel="me">DEV Community: @tuzvpn</a></li>
+      <li><a href="https://www.saashub.com/tuzvpn-alternatives" rel="me">SaaSHub: TUZVPN</a></li>
+      <li><a href="https://hackmd.io/@tuzvpn/vless-reality-diagnostics">HackMD: VLESS Reality Link Diagnostics Checklist</a></li>
+    </ul>
+
+    <footer>
+      Contact: <a href="mailto:operator@tuzvpn.com">operator@tuzvpn.com</a> · <a href="https://www.tuzvpn.com/">www.tuzvpn.com</a>
+    </footer>
+  </main>
+</body>
+</html>
